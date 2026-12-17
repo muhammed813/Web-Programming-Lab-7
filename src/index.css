@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-shell.light {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --surface: #f5f5f5;
+  --border: #d4d4d4;
+  --accent: #0055cc;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.app-shell.dark {
+  --bg: #121212;
+  --text: #f0f0f0;
+  --surface: #1e1e1e;
+  --border: #3a3a3a;
+  --accent: #66a3ff;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.nav-links,
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-link {
+  color: var(--text);
+  text-decoration: none;
+  padding: 4px 8px;
+}
+
+.nav-link.active {
+  font-weight: bold;
+  border-bottom: 2px solid var(--accent);
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.footer {
+  padding: 12px 20px;
+  text-align: center;
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+.filters {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.product-card {
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.product-card img,
+.product-detail img {
+  width: 100%;
+  max-width: 240px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.price {
+  font-weight: bold;
+}
+
+.muted {
+  opacity: 0.75;
+}
+
+.error-text {
+  color: #cc2222;
+}
+
+.detail-actions {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.cart-list {
+  list-style: none;
+  padding: 0;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cart-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 320px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 6px;
+  margin-top: 4px;
+}
+
+a {
+  color: var(--accent);
+}
+
+button {
+  padding: 6px 10px;
+  cursor: pointer;
+}
